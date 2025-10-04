@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Recommender</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>🎯 Career Recommender</h1>
+    <p>Select your skills and interests to get career recommendations</p>
+
+    <div class="section">
+        <h3>Skills</h3>
+        <input type="checkbox" id="python"> Python
+        <input type="checkbox" id="java"> Java
+        <input type="checkbox" id="c++"> C++
+        <input type="checkbox" id="sql"> SQL
+    </div>
+
+    <div class="section">
+        <h3>Interests</h3>
+        <input type="checkbox" id="ai"> AI
+        <input type="checkbox" id="web"> Web Development
+        <input type="checkbox" id="ds"> Data Science
+    </div>
+
+    <button id="recommendBtn">Get Recommendations</button>
+
+    <h2>💼 Recommendations:</h2>
+    <ul id="results"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
